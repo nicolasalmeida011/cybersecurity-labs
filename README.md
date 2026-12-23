@@ -1,2 +1,5 @@
-# cybersecurity-labs
-Hands-on Blue Team labs: digital forensics, incident response and threat analysis.
+# Cybersecurity Labs
+
+Meus estudos práticos de Blue Team.
+
+- [HTB Sherlock BFT](htb-bft/BFT-writeup.md): forense de MFT em um caso de phishing
